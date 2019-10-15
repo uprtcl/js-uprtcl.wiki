@@ -90,7 +90,7 @@ export class SimpleEditor extends moduleConnect(LitElement) {
 }
 ```
 
-## Add the `simple-editor` element inside the `module-container` element.
+## In the HTML of the page, add the `simple-editor` element inside the `module-container` element.
 
 ```html
 <module-container>
