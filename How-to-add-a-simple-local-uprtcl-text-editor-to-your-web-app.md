@@ -25,7 +25,10 @@ const discovery = discoveryModule();
 ## Create a `micro-orchestrator` instance and load the modules in it.
 
 ```javascript
-import { StoreModule } from '@uprtcl/micro-orchestrator';
+import { StoreModule, ReduxTypes } from '@uprtcl/micro-orchestrator';
+import { PatternTypes, EntitiesTypes, PatternsModule, LensesModule, LensesTypes, DiscoveryTypes } from '@uprtcl/cortex';
+import { UprtclTypes } from '@uprtcl/common';
+import { DocumentsTypes } from '@uprtcl/documents';
 
 const orchestrator = new MicroOrchestrator();
 
