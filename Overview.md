@@ -2,7 +2,7 @@ This repo contains tools to help you integrate _Prtcl inside your app.
 
 There are two ways of integrating _Prtcl in your app and start working with Evees: 
 
-1. Reusing/adapting existing open-source _prtcl-compatible web-components to your app.
+1. Reusing/adapting existing open-source drop-in _prtcl-compatible web-components to your app.
 2. Creating new web-components specific to your app structure.
 
 ### Drop-in web-components:
@@ -15,10 +15,17 @@ You can reuse or adapt _prtcl-compatible web-components in your app and let your
    - `Calendar`: Calendar board to crate and display events.
    - `Drawer`: A drawer to organize and store Evees.
 
-I this is a sample of how they might look like:
+This is how the web components listed above might look like:
 <p align="center">
   <img src="https://collectiveone-b1.s3.us-east-2.amazonaws.com/Web/Collage.png?t=1" width="800">
 </p>
+
+**`js-uprtcl`** provides you with:
+
+- the web-components code. 
+- support functions to connect them with the rest of your frontend app (redux module).
+- multiple service providers to store the data (NodeJS, Ethereum, IPFS, OrbitDb, ...). 
+
 
 #### Drop in a Web 3.0 app
 
@@ -33,27 +40,35 @@ Integrating a _Prtcl web-component in a Web 2.0 application requires more work f
 - Use a third-party server to store the Evees and interact with it instead of your backend. This works if your business logic can be decoupled from the Evees and it will require the users to be authenticated both with your backend and with the 'third-party' _Prtcl Service Provider.
 
 
+### Create new _prtcl-compatible web-components
 
+Making your app compatible with the _Prtcl and, thus, working with Evees instead of ephemeral objects has the immediate advantage of making your app compatible with other apps that are already working with Evees and thus, will reduce the cost and risks for users that want to try your app.
 
+There are different degrees in which you can make your app _prtcl-compatible:
 
-The integration 
+#### Create Standard Evees
 
+Adopt the _Prtcl data structures (`Perspective`, `Commit` and `Data`) and their canonical hashing rules to create and store your app objects. Make your objects compatible as many widely used _prtcl-patterns as possible so that you don't need to create a custom cortex module. Then make your backend a read-only _Prtcl Service Provider.
 
-Listed from the lowest to the highest impact, the typical ways to integrate _Prtcl in your app are:
+**`js-uprtcl`** provides you with: 
 
-1. **Create Evees:** adopt the _Prtcl data structures (`Perspective`, `Commit` and `Data`) and their canonical hashing rules to create and store your app objects. Then make your backend a read-only _Prtcl Service Provider: you just need `get` and `getHead()` methods.
+- functions for creating and validating _prtcl-compatible objects and their hashes/ids 
+- cortex modules for handling widely used patterns.
+- frontend components that can be extended and adapted to your custom Evee structures.
 
-     `js-uprtcl` provides functions for creating standard objects and their hashes/ids.
+#### Consume Evees
 
-     With this, you enable other _Prtcl-compatible apps to reference your objects (similar to a standard API) and to create new perspectives of them without losing the link with their origin.
+Besides creating Evees, enable your app to show, create, store and merge new perspectives of Evees that were created in other apps.
 
-2. **Consume Evees:** use Evees compatible with a commonly used data structure like `GenericPost`. 
+**`js-uprtcl`** provides you with: 
 
-    - show and create new perspectives of Evees that were created in other apps.
-    - merge externally created perspectives of Evees into those controlled by your app.
+- Frontend modules to connect with different service providers (ETH, IPFS, OrbitDB, Holochain, CollectiveOne,...)
+- cortex modules to render and merge commonly used data structures.
 
-    `js-uprtcl` provides service provider classes to connect with different platforms (ETH, IPFS, OrbitDB, Holochain, CollectiveOne,...), and cortex modules to render and merge commonly used data structures.
+#### Create new types of Evees
 
-3. **Create new types of Evees:** open your data structure to be used at full in other _prtcl-compatible applications by creating a custom cortex module for them and publishing the module in the _Prtcl Module Repository.
+If you need to work with Evees that are not compatible with existing patterns, develop a cortex module to manipulate the Evees your app creates. This will enable other apps to work with the Evees created in your app.
 
-4.
+**`js-uprtcl`** provides you with: 
+
+- Existing cortex modules that can be used as templates and extended.
