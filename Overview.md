@@ -1,6 +1,37 @@
-The [Underscore Protocol](https://github.com/uprtcl/spec)(_Prtcl) is a simple set of rules for creating and linking platform-agnostic evolving data entities. This repo contains tools to help develop _Prtcl-compatible frontend web-applications.
+This repo contains tools to help you integrate _Prtcl inside your app depending on your needs:
 
-There are different ways to make your application _Prtcl-compatible, each unlocking different features and with different levels of impact on your app structure. 
+1. **Reuse drop-in web-components:** You can reuse or customize _prtcl-compatible web-components in your app to work with:
+   - `GenericPosts`: Bundles of text and images similar to a Tweet or a Facebook post.
+    <p align="center">
+      <img src="https://collectiveone-b1.s3.us-east-2.amazonaws.com/Web/GenericPost.png" height="150">
+    </p>
+    
+   
+   - `SimpleEditor`: Simple editor to write blog-posts or documents that can scale. 
+
+    <p align="center">
+      <img src="https://collectiveone-b1.s3.us-east-2.amazonaws.com/Web/Simple+Editor.png?t=1" height="250">
+    </p>
+
+   - `KanbanBoard`: Kanban board to organize cards in columns.
+    <p align="center">
+      <img src="https://collectiveone-b1.s3.us-east-2.amazonaws.com/Web/Kanban+Board.png?t=1" height="300">
+    </p>
+
+   - `Calendar`: Calendar board to crate and display events.
+   - `Organizer`: A drawer to organize and store Evees.
+   
+Web 3.0: Straightforward integration since the data is stored on a decentralized storage solution (IPFS, SWARM, ...) and the user identity is given by its private key (or DID).
+
+Web 2.0: There are two options: 
+
+- deploy a service provider for the Evees on your backend and link it with the rest of your app using micro-services.
+- use a third party server to store the Evees.
+
+
+
+The integration 
+
 
 Listed from the lowest to the highest impact, the typical ways to integrate _Prtcl in your app are:
 
