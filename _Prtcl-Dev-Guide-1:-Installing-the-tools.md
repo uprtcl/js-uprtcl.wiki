@@ -1,6 +1,6 @@
 Libraries and tools in `js-uprtcl` are available as NPM packages: you just need to download them in your project:
 
-```bash
+```console
 npm install @uprtcl/micro-orchestrator @uprtcl/cortex @uprtcl/common @uprtcl/documents
 ```
 
