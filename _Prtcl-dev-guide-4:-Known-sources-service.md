@@ -1,4 +1,4 @@
-Inside Cortex, there is a builtin mechanism that allows for different service providers to interact with one another, the [DiscoveryService](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_cortex.discoveryservice.html). That same service is in charge of fecthing any content-addressable object by its hash.
+Inside Cortex, there is a builtin mechanism that allows for different service providers to interact with one another, the [DiscoveryService](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_cortex.discoveryservice.html). That service is in charge of fecthing any content-addressable object from any of our configured service providers by its hash.
 
 But to make it work, alongside any service provider you need to include an instance of a [KnownSourcesService](https://uprtcl.github.io/js-uprtcl/interfaces/_uprtcl_cortex.knownsourcesservice.html) to store where objects on other services provider live.
 
