@@ -1,7 +1,7 @@
 ### Developer guide
 [1 - Installing the tools](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-1:-Installing-the-tools)
 
-[2 - Importing dependencies](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Importing-dependencies)
+[2 - Looking around](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Looking-around)
 
 [3 - Configuring service providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers)
 
