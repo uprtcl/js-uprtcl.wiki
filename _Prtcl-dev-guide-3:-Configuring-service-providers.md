@@ -24,6 +24,22 @@ const documentsProvider = new DocumentsIpfs({
 });
 ```
 
-That's it! We now have a service that connects to Ipfs and is able to get and create documents. You can call its functions to create and get [TextNodes](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_documents.html#textnode). 
+That's it! We now have a service that connects to Ipfs and is able to get and create documents. You can call its functions to create and get [TextNodes](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_documents.html#textnode):
+
+```ts
+import { TextType } from '@uprtcl/documents';
+
+// Wait until the provider is ready
+await documentsProvider.ready();
+
+const createdDocument = await documentsProvider.createTextNode({
+  text: '',
+  type: TextType.Paragraph,
+  links: []
+});
+
+const fetchedDocument = await documentsProvider.get(createdDocument.id);
+console.log(fetchedDocument);
+```
 
 When you are done, you can proceed to [4 - Known sources service](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Known-sources-service).
