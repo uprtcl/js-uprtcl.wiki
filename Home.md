@@ -34,4 +34,3 @@ This is how the web components listed above might look like:
   - Helper services to connect with different service providers (Holochain, Ethereum, IPFS, websockets, etc.)
   - Multiplatform services to interact with those service providers
   - Reusable lenses and patterns
-  - 
