@@ -11,6 +11,8 @@
 
 [6 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Displaying-an-entity)
 
+[7 - Adding lens selection](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Adding-lens-selection)
+
 [TBD] Using Cortex without modules
 
 [TBD] Building a pattern
