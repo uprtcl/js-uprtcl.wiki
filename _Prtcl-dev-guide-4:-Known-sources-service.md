@@ -1,6 +1,24 @@
-Inside Cortex, there is a builtin mechanism that allows for different service providers to interact with one another, the [DiscoveryService](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_cortex.discoveryservice.html).
+Inside Cortex, there is a builtin mechanism that allows for different service providers to interact with one another, the [DiscoveryService](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_cortex.discoveryservice.html). That same service is in charge of fecthing any content-addressable object by its hash.
 
-But to make it work, alongside any service provider I need to include an instance of a [KnownSourcesService](https://uprtcl.github.io/js-uprtcl/interfaces/_uprtcl_cortex.knownsourcesservice.html) to store where objects on other services provider live.
+But to make it work, alongside any service provider you need to include an instance of a [KnownSourcesService](https://uprtcl.github.io/js-uprtcl/interfaces/_uprtcl_cortex.knownsourcesservice.html) to store where objects on other services provider live.
+
+Let's add an instance of [KnownSourcesHolochain](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_connections.knownsourcesholochain.html) an create a [DiscoverableSource](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html#discoverablesource) for our `documentsProvider` of step 3.
+
+```ts
+import { KnownSourcesHolochain } from '@uprtcl/connections';
+
+const knownSources = new KnownSourcesHolochain({
+  host: 'ws://localhost:8888',
+  instance: 'test-instance'
+});
+
+const discoverableDocs = {
+  service: documentsProvider,
+  knownSources: knownSources
+};
+```
+
+To make it run, you need to run an instance of the `discovery` zome in from the [hc-uprtcl](https://github.com/uprtcl/hc-uprtcl) in your localhost.
 
 If you want to known how the `DiscoveryService` works, read on. Or maybe, you can just proceed to [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules).
 
