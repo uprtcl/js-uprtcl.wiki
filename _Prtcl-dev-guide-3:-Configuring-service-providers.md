@@ -32,13 +32,13 @@ import { TextType } from '@uprtcl/documents';
 // Wait until the provider is ready
 await documentsProvider.ready();
 
-const createdDocument = await documentsProvider.createTextNode({
+const createdDocumentId = await documentsProvider.createTextNode({
   text: '',
   type: TextType.Paragraph,
   links: []
 });
 
-const fetchedDocument = await documentsProvider.get(createdDocument.id);
+const fetchedDocument = await documentsProvider.get(createdDocumentId);
 console.log(fetchedDocument);
 ```
 
