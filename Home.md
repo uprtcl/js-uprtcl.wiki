@@ -2,6 +2,8 @@ Welcome to the js-uprtcl developer guide!
 
 >_Prtcl resources: [Overview](https://github.com/uprtcl/spec/wiki), [Spec](https://github.com/uprtcl/spec), [Dev guide](https://github.com/uprtcl/js-uprtcl/wiki), [API reference](https://uprtcl.github.io/js-uprtcl/)
 
+To start the developer guide, click [here](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-1:-Installing-the-tools)!
+
 # Overview
 This repo contains tools to help you integrate _Prtcl inside your app. 
 
