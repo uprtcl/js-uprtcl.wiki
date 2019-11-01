@@ -7,7 +7,7 @@ Let's configure the [documentsModule](https://uprtcl.github.io/js-uprtcl/modules
 ```ts
 import { documentsModule } from '@uprtcl/documents';
 
-...
+//...code from the previous step
 
 const docs = documentsModule([
   discoverableDocs,
@@ -28,4 +28,4 @@ const entitiesReducerModule = entitiesReduxModule();
 const lenses = lensesModule();
 ```
 
-That's it...! Though our modules don't do anything yet! Let's gently proceed to [6 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Loading-modules-with-micro-orchestrator) to learn how to load our powerful modules.
+That's it... Though our modules don't do anything yet. Let's gently proceed to [6 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Loading-modules-with-micro-orchestrator) to learn how to load our powerful modules.
