@@ -20,7 +20,7 @@ const discoverableDocs = {
 
 To make it run, you need to run an instance of the `discovery` zome in from the [hc-uprtcl](https://github.com/uprtcl/hc-uprtcl) in your localhost.
 
-If you want to known how the `DiscoveryService` works, read on. Or maybe, you can just proceed to [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules).
+If you want to known how the `DiscoveryService` works, read on. Otherwise, you can just proceed to [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules).
 
 ## Deep explanation of the `DiscoveryService`
 
