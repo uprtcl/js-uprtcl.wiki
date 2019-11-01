@@ -3,9 +3,9 @@
 
 [2 - Looking around](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Looking-around)
 
-[3 - Known sources service](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Known-sources-service)
+[3 - Configuring service providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers)
 
-[4 - Configuring service providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Configuring-service-providers)
+[4 - Known sources service](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Known-sources-service)
 
 [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules)
 
