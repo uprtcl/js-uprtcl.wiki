@@ -1,0 +1,13 @@
+Inside Cortex, there is a builtin mechanism that allows for different service providers to interact with one another, the [DiscoveryService](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_cortex.discoveryservice.html).
+
+But to make it work, alongside any service provider I need to include an instance of a [KnownSourcesService](https://uprtcl.github.io/js-uprtcl/interfaces/_uprtcl_cortex.knownsourcesservice.html) to store where objects on other services provider live.
+
+If you want to known how the `DiscoveryService` works, read on. Or maybe, you can just proceed to [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules).
+
+## Deep explanation of the `DiscoveryService`
+
+The basic mechanic is as follows: in our application, we have configured different service providers that store content addressable objects, as well as other kinds of content. From one service provider, I can store content with links to objects in other service provider, as long as I know where to look for it in the form of a service provider identifier.
+
+At any point in time, when we fetch content-addressable objects from a service provider, we ask its associated `KnownSourcesService` for the location of the object's links to other content addressable objects. We store those "known sources" in an IndexDB table (by default), creating an index of "where are the objects stored".
+
+Later, when we want to update or create a content addressable object in a service provider, we get its links to other content addressable objects. Then, we add the known sources of those linked objects to the `KnownSourcesService` associated to that service provider.
