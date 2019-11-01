@@ -13,7 +13,7 @@
 
 [7 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Displaying-an-entity)
 
-[8 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding the _Prtcl module)
+[8 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding-the-_Prtcl-module)
 
 [9 - Adding lens selection](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-9:-Adding-lens-selection)
 
