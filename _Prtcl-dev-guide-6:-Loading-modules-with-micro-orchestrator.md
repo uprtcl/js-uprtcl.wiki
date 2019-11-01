@@ -29,7 +29,7 @@ await orchestrator.loadModules(
 
 In order to allow the swap of one module for another of its own kind, we need to include their ID. This way, in the future anyone could build their own version of the `DiscoveryModule` (with the same interface but changing its behaviour) and all other modules would still work.
 
-> It is recommended to have only one instance of the `micro-orchestrator` in your application, to avoid conflicts. 
+> It is recommended to have only one instance of the `micro-orchestrator` in your application as close as the root of your application as possible, to avoid conflicts. 
 
 > Under the hood, `MicroOrchestrator` is maintaining an [InversifyJS](https://github.com/inversify/InversifyJS) container to manage dependencies. It's accessible as `microorchestrator.container` and exposes all the `InversifyJS` API to app developers.
 
