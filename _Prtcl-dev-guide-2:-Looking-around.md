@@ -11,3 +11,13 @@ Here is your first choice:
 - If you want to learn how to build your own modules, go to [TBD]
 
 Ah! And before you go on your adventure, maybe you should prepare by reading the [Cortex framework documentation and vision](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html). Things will make much more sense with that vision in mind.
+
+## Packages overview
+
+There are 3 packages that make up the necessary infrastructure to build applications using Cortex modules:
+
+- [@uprtcl/micro-orchestrator](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_micro_orchestrator.html): manages modules loading, provides primitive types. 
+- [@uprtcl/cortex](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html): contains the basic cortex primitives, types, reusable services and unopinionated modules.
+- [@uprtcl/connections](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_connections.html): small package with standard [Connection](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_connections.connection.html) wrappers around centralized and decentralized backends.
+
+The package [@uprtcl/common](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_common.html): contains opinionated basic modules and patterns needed for many applications (version control, access control, drafting...). This is were the current implementation of web client of the [_Prtcl](https://github.com/uprtcl/spec) is.
