@@ -5,7 +5,7 @@ Let's instantiate it!
 ```ts
 import { MicroOrchestrator } from '@uprtcl/micro-orchestrator';
 
-const microorchestrator = new MicroOrchestrator();
+const orchestrator = new MicroOrchestrator();
 ```
 
 > It is recommended to have only one instance of the `micro-orchestrator` in your application as close as the root of your application as possible, to avoid conflicts between different instances and to have in one place all the modules and their configuration. 
