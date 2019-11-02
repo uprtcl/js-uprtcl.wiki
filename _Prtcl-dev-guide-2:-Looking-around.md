@@ -9,3 +9,5 @@ Here is your first choice:
 - If you want to learn how to develop and add your own service providers, go [TBD]
 - If you want to learn how to extend the modues with custom functionality, go to [TBD]
 - If you want to learn how to build your own modules, go to [TBD]
+
+Ah! And before you go on your adventure, maybe you should prepare reading the [Cortex framework documentation and vision](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html). Things will make much more sense with that vision in mind.
