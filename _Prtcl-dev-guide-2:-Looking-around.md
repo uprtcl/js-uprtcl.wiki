@@ -1,3 +1,11 @@
-TBD
+All the code in _Prtcl is intended to be reusable, configurable and extendable as much as possible. However, joining all the stack together results in fully ready and functional modules that can be composed together to build bigger applications.
 
-Go to [3 - Configuring-service-providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers).
+This allows for a wide range of different strategies when using these tools. When navigating this guide, you'll often be offered more than one way to proceed (remember Choose Your Own Adventure books?). The only thing you have to remember is that the higher the number of the step, the more advanced its guide is. 
+
+Here is your first choice: 
+
+- If you want to configure and use already developed modules, go to [3 - Configuring-service-providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers).
+- If you want to configure and use separate components and services without using the modules, go to [TBD]
+- If you want to learn how to develop and add your own service providers, go [TBD]
+- If you want to learn how to extend the modues with custom functionality, go to [TBD]
+- If you want to learn how to build your own modules, go to [TBD]
