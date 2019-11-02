@@ -1,6 +1,6 @@
 All the code in _Prtcl is intended to be reusable, configurable and extendable as much as possible. However, joining all the stack together results in fully ready and functional modules that can be composed together to build bigger applications.
 
-This allows for a wide range of different strategies when using these tools. When navigating this guide, you'll often be offered more than one way to proceed (remember Choose Your Own Adventure books?). The only thing you have to remember is that the higher the number of the step, the more advanced its guide is. 
+This allows for a wide range of different strategies when using these tools. When navigating this guide, you'll often be offered more than one way to proceed (remember _Choose Your Own Adventure_ books?). The only thing you have to remember is that the higher the number of the step, the more advanced its guide is. 
 
 Here is your first choice: 
 
