@@ -35,4 +35,4 @@ This is how the web components listed above might look like:
 - All the infrastructure needed to develop new modules:
   - Helper services to connect with different service providers (Holochain, Ethereum, IPFS, websockets, etc.)
   - Multiplatform services to interact with those service providers
-  - Reusable lenses and patterns
+  - Reusable web-components (lenses) and patterns
