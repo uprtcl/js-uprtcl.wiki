@@ -13,14 +13,12 @@ const uprtclProvider = new UprtclEthereum('ws://localhost:8545', {
   protocol: 'https'
 });
 
-const discoverableUprtcl = { service: uprtclProvider, knownSources: knownSources };
+const discoverableUprtcl = { service: uprtclProvider };
 
 const uprtcl = uprtclModule([discoverableUprtcl]);
 
 await orchestrator.loadModules(uprtcl);
 ```
-
-As we did with the `documentsProvider`, we need to add a `KnownSourcesService` alongside it.
 
 Now, let's extend the way in which we created the document inside the app:
 
