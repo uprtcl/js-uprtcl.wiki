@@ -8,4 +8,4 @@ npm install @uprtcl/micro-orchestrator @uprtcl/cortex @uprtcl/common @uprtcl/doc
 
 Woohoo, that was easy! Don't worry, more complicated tasks will come. 
 
-For now, you can move to [2 - Looking around](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Looking-around)
+For now, you can move to [2 - Looking around](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Looking-around).
