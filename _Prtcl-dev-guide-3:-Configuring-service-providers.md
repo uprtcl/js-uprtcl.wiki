@@ -42,4 +42,4 @@ const fetchedDocument = await documentsProvider.get(createdDocumentId);
 console.log(fetchedDocument);
 ```
 
-When you are done, you can proceed to [4 - Known sources service](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Known-sources-service).
+When you are done, you can proceed to [4 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Configuring-modules).
