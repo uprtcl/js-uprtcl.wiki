@@ -35,3 +35,7 @@ const createdPerspective = await perspectivePattern.create({dataId: createdDocum
 
 document.getElementById('root-entity').hash = createdPerspective.id;
 ```
+
+You can see the result of the process up until now in the [simple-editor demo](https://github.com/uprtcl/js-uprtcl/tree/develop/demos/simple-editor).
+
+Great! You can start experimenting now with all the tools. If you want to know how to connect and interact with multiple backends, proceed to [8 - Adding multiple backends](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding-multiple-backends). 
