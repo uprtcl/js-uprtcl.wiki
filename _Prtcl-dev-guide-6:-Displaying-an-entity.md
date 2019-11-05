@@ -24,4 +24,4 @@ document.getElementById('root-entity').hash = createdDocumentId;
 
 And that's it! If you load your project in a browser, you should see your text rendered.
 
-Nice work! More advanced process are yet to be documented, but for now have fun playing with this tools. 
+Nice work! If you want to power up the funcionalities of your app, follow the trail to [7 - Adding the _Prtcl module](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Adding-the-_Prtcl-module).
