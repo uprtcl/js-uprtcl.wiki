@@ -11,7 +11,7 @@
 
 [6 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Displaying-an-entity)
 
-[7 - Adding the _Prtcl module](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Adding-the-Evees-module)
+[7 - Adding the Evees module](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Adding-the-Evees-module)
 
 [8 - Adding multiple backends](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding-multiple-backends)
 
