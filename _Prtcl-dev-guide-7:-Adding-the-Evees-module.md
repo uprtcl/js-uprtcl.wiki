@@ -4,20 +4,23 @@ Most of applications will require its content to be updated, even when that cont
 
 The _Prtcl is aimed to provide generic version control to any kind of content-addressable data. Not only we will be able to create new versions of the same document, but we will be also able to create our own perspective of it.
 
-Let's include the _Prtcl Cortex module in our editor app. For that, we will have to instantiate the _Prtcl service provider [UprtclEthereum](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_common.uprtclethereum.html). 
+Let's include the _Prtcl Cortex module in our editor app. For that, we will have to instantiate the Evees service provider [EveesEthereum](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_common.eveesethereum.html). 
 
 ```ts
-const uprtclProvider = new UprtclEthereum('ws://localhost:8545', {
-  host: 'ipfs.infura.io',
-  port: 5001,
-  protocol: 'https'
+import { EveesEthereum, eveesModule, } from '@uprtcl/evees';
+
+... previously defined ipfsConnectoin
+
+const ethConnection = new EthereumConnection({ provider: 'ws://localhost:8545' });
+
+const eveesProvider = new EveesEthereum(ethConnection, ipfsConnection);
+
+const evees = eveesModule([{ service: eveesProvider }]);
+
+await orchestrator.loadModules({
+  id: EveesTypes.Module,
+  module: evees
 });
-
-const discoverableUprtcl = { service: uprtclProvider };
-
-const uprtcl = uprtclModule([discoverableUprtcl]);
-
-await orchestrator.loadModules(uprtcl);
 ```
 
 Now, let's extend the way in which we created the document inside the app:
@@ -29,7 +32,7 @@ const createdDocumentId = await documentsProvider.createTextNode({
   links: []
 });
 
-const perspectivePattern = orchestrator.container.get(UprtclTypes.PerspectivePattern);
+const perspectivePattern = orchestrator.container.get(EveesTypes.PerspectivePattern);
 
 const createdPerspective = await perspectivePattern.create({dataId: createdDocumentId});
 

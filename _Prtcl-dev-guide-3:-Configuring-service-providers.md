@@ -15,13 +15,16 @@ Any service that implements this interface will be able to interact with all the
 Now, let's import the [DocumentsIpfs](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_documents.documentsipfs.html) provider and configure it:
 
 ```ts
+import { IpfsConnection } from '@uprtcl/connections';
 import { DocumentsIpfs } from '@uprtcl/documents';
 
-const documentsProvider = new DocumentsIpfs({
+  const ipfsConnection = new IpfsConnection({
     host: 'ipfs.infura.io',
     port: 5001,
     protocol: 'https'
-});
+  });
+
+const documentsProvider = new DocumentsIpfs(ipfsConnection);
 ```
 
 That's it! We now have a service that connects to Ipfs and is able to get and create documents. You can call its functions to create and get [TextNodes](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_documents.html#textnode):

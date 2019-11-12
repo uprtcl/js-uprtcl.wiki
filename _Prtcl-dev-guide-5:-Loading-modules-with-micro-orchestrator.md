@@ -1,4 +1,4 @@
-[MicroOrchestrator](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_micro_orchestrator.microorchestrator.html) is a very thin class that manages the dependencies between modules, and ensures that a module is not loaded more than once, even if we load modules later in the application runtime.
+[MicroOrchestrator](https://uprtcl.github.io/js-uprtcl/classes/_uprtcl_micro_orchestrator.microorchestrator.html) is a very thin class that manages the dependencies between modules, and ensures that a module is not loaded more than once, even if we load modules later in the application runtime. It is the recommended way to use all the tools and libraries, although they can be used without it.
 
 Let's instantiate it!
 
@@ -8,17 +8,23 @@ import { MicroOrchestrator } from '@uprtcl/micro-orchestrator';
 const orchestrator = new MicroOrchestrator();
 ```
 
-> It is recommended to have only one instance of the `micro-orchestrator` in your application as close as the root of your application as possible, to avoid conflicts between different instances and to have in one place all the modules and their configuration. 
+> It is recommended to have only one instance of the `micro-orchestrator` in your application as close as the root of your application as possible, to avoid conflicts between different instances and to have in one place all the modules and their configuration.
 
-That was easy! Now for the fun part, let's load all our modules together. 
+That was easy! Now for the fun part, let's load all our modules together.
 
 ```ts
-import { PatternTypes, DiscoveryTypes, EntitiesTypes, LensesTypes } from '@uprtcl/cortex';
-import { ReduxTypes } from '@uprtcl/micro-orchestrator';
+import {
+  PatternTypes,
+  DiscoveryTypes,
+  EntitiesTypes,
+  LensesTypes,
+  EntitiesReduxModule
+} from '@uprtcl/cortex';
+import { ReduxTypes, ReduxStoreModule } from '@uprtcl/micro-orchestrator';
 
 await orchestrator.loadModules(
   { id: ReduxTypes.Module, module: ReduxStoreModule },
-  { id: EntitiesTypes.Module, module: entitiesReducerModule },
+  { id: EntitiesTypes.Module, module: EntitiesReduxModule },
   { id: PatternTypes.Module, module: PatternsModule },
   { id: DiscoveryTypes.Module, module: discovery },
   {
