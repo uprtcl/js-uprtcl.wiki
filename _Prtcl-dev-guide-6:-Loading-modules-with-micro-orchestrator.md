@@ -39,4 +39,4 @@ In order to allow the swap of one module for another of its own kind, we need to
 
 > Under the hood, `MicroOrchestrator` is maintaining an [InversifyJS](https://github.com/inversify/InversifyJS) container to manage all dependencies. It's accessible as `microorchestrator.container` and exposes all the `InversifyJS` API to app developers.
 
-Almost there! Now all we need to do is gather the results of our hard work at [6 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Displaying-an-entity).
+Almost there! Now all we need to do is gather the results of our hard work at [7 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Displaying-an-entity).

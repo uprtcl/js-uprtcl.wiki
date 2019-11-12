@@ -4,7 +4,7 @@ This allows for a wide range of different strategies when using these tools. Whe
 
 Here is your first choice: 
 
-- If you want to configure and use already developed modules, go to [3 - Configuring-service-providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers).
+- If you want to configure and use already developed modules, go to [3 - Cortex modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Cortex-modules).
 - If you want to configure and use separate components and services without using the modules, go to [TBD]
 - If you want to learn how to develop and add your own service providers, go [TBD]
 - If you want to learn how to extend the modues with custom functionality, go to [TBD]

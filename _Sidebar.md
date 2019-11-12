@@ -1,21 +1,24 @@
 ### Developer guide
+
 [1 - Installing the tools](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-1:-Installing-the-tools)
 
 [2 - Looking around](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-2:-Looking-around)
 
-[3 - Configuring service providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Configuring-service-providers)
+[3 - Cortex modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-3:-Cortex-modules)
 
-[4 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Configuring-modules)
+[4 - Configuring service providers](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Configuring-service-providers)
 
-[5 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Loading-modules-with-micro-orchestrator)
+[5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules)
 
-[6 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Displaying-an-entity)
+[6 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Loading-modules-with-micro-orchestrator)
 
-[7 - Adding the Evees module](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Adding-the-Evees-module)
+[7 - Displaying an entity](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-7:-Displaying-an-entity)
 
-[8 - Adding multiple backends](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding-multiple-backends)
+[8 - Adding the Evees module](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-8:-Adding-the-Evees-module)
 
-[TBD] [9 - Adding lens selection](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-9:-Adding-lens-selection)
+[9 - Adding multiple backends](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-9:-Adding-multiple-backends)
+
+[TBD][10 - adding lens selection](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-10:-Adding-lens-selection)
 
 [TBD] Using Cortex without modules
 

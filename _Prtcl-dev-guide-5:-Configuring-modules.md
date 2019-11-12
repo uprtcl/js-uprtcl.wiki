@@ -31,4 +31,4 @@ const discovery = discoveryModule();
 const lenses = lensesModule();
 ```
 
-That's it... Though our modules don't do anything yet. Let's gently proceed to [5 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Loading-modules-with-micro-orchestrator) to learn how to load our powerful modules.
+That's it... Though our modules don't do anything yet. Let's gently proceed to [6 - Loading modules with micro-orchestrator](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-6:-Loading-modules-with-micro-orchestrator) to learn how to load our powerful modules.

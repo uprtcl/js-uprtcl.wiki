@@ -45,4 +45,4 @@ const fetchedDocument = await documentsProvider.get(createdDocumentId);
 console.log(fetchedDocument);
 ```
 
-When you are done, you can proceed to [4 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-4:-Configuring-modules).
+When you are done, you can proceed to [5 - Configuring modules](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-5:-Configuring-modules).
