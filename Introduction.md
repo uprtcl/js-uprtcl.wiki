@@ -8,25 +8,18 @@ Before starting, let's take a look at the overall architecture of the final appl
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vSgiajZy4NFoVgkMtTTXgDp-Cn8X9wgRHI7QylHiCI21lCeYlImND2z8EAyKOapQwQHdmaOMzZOwIZ2/pub?w=1089&amp;h=806">
 
-**Micro-Orchestrator**: The application use a Micro-Orchestrator that serves as a container of "dependencies" (Javascript Objects) that are made available to each other and to the application code. 
+These are the key elements of an application developed using the Cortex Framework:
 
-In the Cortex Framework, Micro-Orchestator includes two essential groups of dependencies: The patterns and the service providers.
+- **Micro-Orchestrator**: The application uses a Micro-Orchestrator that serves as a container of "dependencies" (Javascript Objects) that are made available to each other and to the application code. 
 
-**Patterns**: A Pattern is a JS Class that include a set of functionalities designed to work with entities that fullfill a given *condition*. When an entity fullfill said condition it is said that the entity *has* that pattern. 
+  In the Cortex Framework,the Micro-Orchestator includes two essential "groups" of dependencies: The Patterns and the Service Providers.
 
-Patterns are useful because they can be used to dynamically add functionalities to entities without imposing strict conditions to their type and structure.
+- **Patterns**: A Pattern is a JS Class that includes a set of functionalities designed to work with entities that fullfill a given *condition*. When an entity fullfill said condition it is said that the entity *has* that pattern. 
 
-**Service Providers**: A Service Provider is a JS-Class that implements a given interface and translate it to the specific needs of a given "backend" or any other storage service.
+  Patterns are useful because they can be used to dynamically add multiple functionalities to an entity without imposing strict conditions to the entity type and structure. One entity can *have* many patterns
 
-**Custom Elements**: In addition, the Cortex Framework registers a set of `HTMLElement` Custom Elements in the Browser elements registry that can be directly used by the application.
+- **Service Providers**: A Service Provider is a JS-Class that implements a given interface and translate it to the specific needs of a given "backend" or any other storage service.
+
+- **Custom Elements**: In addition, the Cortex Framework registers a set of `HTMLElement` Custom Elements in the Browser elements registry that can be directly used by the application.
 
 
-...
-Diagram showing Cortex 
-
-- Document Provider
-- Modules
-- Microorchestrator
-- Rendering
-- Evees
-- Multi backends
