@@ -8,5 +8,5 @@ For an introduction to _Prtcl and its architecture, please visit [the _Prtcl Int
 
 For the technical documentation of `js-uprtcl` modules please refer to the [API Documentation](https://uprtcl.github.io/js-uprtcl/). (Recommended if you need in depth technical references).
 
-Or if you are ready to start hacking with _Prtcl...
+And if you are ready to start hacking with _Prtcl...
 ### [start the developer guide!](https://github.com/uprtcl/js-uprtcl/wiki/_Prtcl-dev-guide-1:-Installing-the-tools)

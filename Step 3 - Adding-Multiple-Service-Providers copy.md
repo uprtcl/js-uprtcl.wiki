@@ -100,7 +100,8 @@ export class SimpleEditor extends moduleConnect(LitElement) {
     return html`
       ${this.textNode
         ? html`
-            <uprtcl-evee .id=${this.perspective.id}></uprtcl-evee>
+            <cortex-entity .hash=${this.perspective.id}>
+            </cortex-entity>
           `
         : html`
             Loading...
@@ -110,9 +111,7 @@ export class SimpleEditor extends moduleConnect(LitElement) {
 }
 ```
 
-`TextNode` objects are content addressable, and, thus, they can't be updated. In the next step we will create an `Evee` whose content is a `TextNode`.
-
-## [Proceed to Step 3!]()
+## [Proceed to Step 4!]()
 
 
 
