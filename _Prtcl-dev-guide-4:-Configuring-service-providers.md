@@ -1,5 +1,7 @@
 A service provider is a connection to any back-end (centralized or decentralized) that provides certain funcionalities to use in our modules.
 
+[PEPO: I have combined the install, provider and microorchestator steps into one Step 1]
+
 Each Cortex module offers an interface that the service providers for this module should implement. Let's look at [DocumentsProvider](https://uprtcl.github.io/js-uprtcl/interfaces/_uprtcl_documents.documentsprovider.html):
 
 ```ts

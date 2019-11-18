@@ -8,6 +8,8 @@ Each module represents a slice of vertical functionality, built form these parts
 
 For example, `tasks` module would include:
 
+[PEPO: I suggest we dont create "temporary" examples. Lest stick to the simple editor demo and use only that at the beginning. I also suggest we present examples of code that is actually implemented and part of the demo that the user will be able to download.]
+
 - Patterns:
   - `TaskPattern`: implements the differents pattern that our `Task` entity follows.
   - `DependencyPattern`: implements generic dependency linking for any two content addressable objects.

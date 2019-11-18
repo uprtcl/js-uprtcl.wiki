@@ -24,6 +24,8 @@ If you want to known how the `DiscoveryService` works, read on. Otherwise, you c
 
 ## Advanced explanation of the `DiscoveryService`
 
+[PEPO: I now realize that I have made the guide more of a tutorial, Maybe the concepts can be moved to the API documentation and referenced from the tutorial?]
+
 The basic mechanic of the `DiscoveryService` is as follows: in our application, we have configured different service providers that store content addressable objects. From one service provider, I can store content with links to objects in other service provider, as long as I know where to look for it in the form of a service provider identifier.
 
 At any point in time, when we fetch content-addressable objects from a service provider, we ask its associated `KnownSourcesService` for the location of the object's links to other content addressable objects. We store those "known sources" in an IndexDB table (by default), creating an index containing "where are the objects stored".
